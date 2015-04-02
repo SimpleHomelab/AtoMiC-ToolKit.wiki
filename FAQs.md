@@ -1,7 +1,7 @@
 **What is AtoMiC ToolKit?**  
 It is a set of script written to automate installation of HTPC / NAS / Home Server related software. Installation of these software often require commandline work. AtoMiC ToolKit automates the process with minimal manual commandline activity.
 
-**Where can I find more information about AtoMiC ToolKit?** 
+**Where can I find more information about AtoMiC ToolKit?**  
 Visit <a href="http://www.htpcbeginner.com/atomic-toolkit/">AtoMiC ToolKit</a> page on on htpcBeginner.com.
 
 
