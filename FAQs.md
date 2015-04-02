@@ -24,5 +24,6 @@ Install software using AtoMiC ToolKit is not any less secure than installing eac
 **Does AtoMiC ToolKit collect and share any data?**  
 No. Nothing. Nada. 
 
-**What does AtoMiC stand for?**
+
+**What does AtoMiC stand for?**  
 AtoMiC is an acronym of **A**u**to**mate Your **M**ed**i**a **C**enter.
